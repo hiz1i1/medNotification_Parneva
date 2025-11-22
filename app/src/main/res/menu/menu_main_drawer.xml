@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_today"
+        android:title="Сегодняшние приёмы"
+        android:icon="@drawable/ic_today" />
+
+    <item
+        android:id="@+id/nav_history"
+        android:title="История приёмов"
+        android:icon="@drawable/ic_history" />
+
+    <item
+        android:id="@+id/nav_medicines"
+        android:title="Список препаратов"
+        android:icon="@drawable/ic_medication" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Настройки"
+        android:icon="@drawable/ic_settings" />
+
+</menu>

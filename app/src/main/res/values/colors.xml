@@ -1,0 +1,14 @@
+<resources>
+    <color name="med_bg">#F5F7FA</color>
+
+    <color name="med_primary">#4F6D7A</color>
+    <color name="med_primary_dark">#3A5060</color>
+    <color name="med_accent">#A3D9A5</color>
+
+    <color name="med_text_primary">#263238</color>
+    <color name="med_text_secondary">#607D8B</color>
+
+    <color name="med_button_text">#FFFFFF</color>
+    <color name="med_card_bg">#FFFFFFFF</color>
+
+</resources>

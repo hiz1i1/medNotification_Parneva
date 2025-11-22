@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Редактирование приёма"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/med_text_primary"
+            android:paddingBottom="8dp" />
+
+
+        <!-- Лекарство -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.LabelText"
+            android:text="Лекарство" />
+
+        <Spinner
+            android:id="@+id/spinnerMedicine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Дата -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.LabelText"
+            android:layout_marginTop="16dp"
+            android:text="Дата" />
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.BodyText"
+            android:text="Дата не выбрана" />
+
+        <Button
+            android:id="@+id/btnPickDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.Button.Secondary"
+            android:layout_marginTop="8dp"
+            android:text="Выбрать дату" />
+
+        <!-- Время -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.LabelText"
+            android:layout_marginTop="16dp"
+            android:text="Время" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.BodyText"
+            android:text="Время не выбрано" />
+
+        <Button
+            android:id="@+id/btnPickTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.Button.Secondary"
+            android:layout_marginTop="8dp"
+            android:text="Выбрать время" />
+
+        <!-- Кнопки действий -->
+        <Button
+            android:id="@+id/btnSaveIntake"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.Button.Primary"
+            android:layout_marginTop="24dp"
+            android:text="Сохранить" />
+
+        <Button
+            android:id="@+id/btnCancelIntake"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Med.Button.Secondary"
+            android:layout_marginTop="8dp"
+            android:text="Отмена" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<resources>
+
+    <style name="Theme.MedNotification" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/med_bg</item>
+        <item name="android:textColor">@color/med_text_primary</item>
+        <item name="colorPrimary">@color/med_primary</item>
+        <item name="colorPrimaryVariant">@color/med_primary_dark</item>
+        <item name="colorAccent">@color/med_accent</item>
+    </style>
+
+</resources>

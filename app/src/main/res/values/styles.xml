@@ -1,0 +1,58 @@
+<resources>
+
+    <!-- Базовый стиль Med (чтобы удовлетворить все ссылки @style/Med) -->
+    <style name="Med" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+
+    <!-- Подписи полей (Лекарство, Дозировка...) -->
+    <style name="Med.LabelText">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/med_text_secondary</item>
+    </style>
+
+    <!-- Основной текст -->
+    <style name="Med.BodyText">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/med_text_primary</item>
+    </style>
+
+    <!-- Основная кнопка -->
+    <style name="Med.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/med_button_text</item>
+        <item name="backgroundTint">@color/med_primary</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <!-- Вторичная кнопка -->
+    <style name="Med.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/med_primary</item>
+        <item name="strokeColor">@color/med_primary</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <!-- Карточка -->
+    <style name="Med.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="cardBackgroundColor">@color/med_card_bg</item>
+    </style>
+
+    <!-- Поле ввода -->
+    <style name="Med.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@android:drawable/edit_text</item>
+        <item name="android:textColor">@color/med_text_primary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+</resources>
